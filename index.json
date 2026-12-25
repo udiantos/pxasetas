@@ -1,11 +1,13 @@
 {"categories":[
- {"id":"stickers","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers.zip","size":3520000,"version":1},
- {"id":"emojis","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/emojis.zip","size":3560000,"version":1},
- {"id":"bg","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/bg.zip","size":10450000,"version":1}
+ {"id":"Stickers","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers.zip","size":3520000,"version":1},
+ {"id":"Emojis","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/emojis.zip","size":3560000,"version":1},
+ {"id":"Logo","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/logo.zip","size":10450000,"version":1},
+ {"id":"Effect","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/effect.zip","size":10450000,"version":1}
 ],
 "fonts":[
  {"id":"basic","name":"Basic","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-basic.zip","size":1739938,"count":40,"version":1},
  {"id":"poster","name":"Poster","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-poster.zip","size":364373,"count":20,"version":1},
  {"id":"fancy","name":"Fancy","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-fancy.zip","size":2662466,"count":39,"version":1},
- {"id":"non-latin","name":"non-Latin","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-non-latin.zip","size":643202,"count":13,"version":1}
+ {"id":"non-latin","name":"non-Latin","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-non-latin.zip","size":643202,"count":13,"version":1},
+ {"id":"other","name":"Other","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-other.zip","size":643202,"count":1,"version":1}
 ]}
