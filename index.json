@@ -1,15 +1,31 @@
 {"categories":[
- {"id":"Stickers","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers.zip","size":3520000,"version":1},
- {"id":"Emojis","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/emojis.zip","size":3560000,"version":1},
- {"id":"Logo","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/logo.zip","size":10450000,"version":1},
- {"id":"Effect","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/effect.zip","size":10450000,"version":1}
+ {"id":"Stickers","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/stickers.zip","size":3691832,"version":1},
+ {"id":"Emojis","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/emojis.zip","size":3742947,"version":1},
+ {"id":"Logo","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/logo.zip","size":562431,"version":1},
+ {"id":"Effect","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/effect.zip","size":10450000,"version":1}
 ],
 "fonts":[
- {"id":"basic","name":"Basic","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-basic.zip","size":1739938,"count":40,"version":1},
- {"id":"poster","name":"Poster","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-poster.zip","size":364373,"count":20,"version":1},
- {"id":"fancy","name":"Fancy","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-fancy.zip","size":2662466,"count":39,"version":1},
- {"id":"non-latin","name":"non-Latin","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-non-latin.zip","size":643202,"count":13,"version":1},
- {"id":"other","name":"Other","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-other.zip","size":643202,"count":1,"version":1}
+ {"id":"sans-serif","name":"Sans serif","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-sans-serif.zip","size":8615532,"count":183,"version":1},
+ {"id":"serif","name":"Serif","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-serif.zip","size":1615798,"count":26,"version":1},
+ {"id":"blackletter","name":"Blackletter","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-blackletter.zip","size":373278,"count":8,"version":1},
+ {"id":"brush","name":"Brush","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-brush.zip","size":3063935,"count":32,"version":1},
+ {"id":"cartoon","name":"Cartoon","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-cartoon.zip","size":939962,"count":27,"version":1},
+ {"id":"display","name":"Display","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-display.zip","size":5169495,"count":289,"version":1},
+ {"id":"fun","name":"Fun","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-fun.zip","size":2133509,"count":29,"version":1},
+ {"id":"futuristic","name":"Futuristic","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-futuristic.zip","size":1663328,"count":143,"version":1},
+ {"id":"grunge","name":"Grunge","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-grunge.zip","size":2806916,"count":34,"version":1},
+ {"id":"handwriting","name":"Handwriting","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-handwriting.zip","size":956237,"count":30,"version":1},
+ {"id":"horror","name":"Horror","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-horror.zip","size":432401,"count":11,"version":1},
+ {"id":"icon","name":"Icon","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-icon.zip","size":1176303,"count":23,"version":1},
+ {"id":"monospace","name":"Monospace","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-monospace.zip","size":848136,"count":13,"version":1},
+ {"id":"non-latin","name":"non-Latin","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-non-latin.zip","size":240446,"count":6,"version":2},
+ {"id":"pixel","name":"Pixel","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-pixel.zip","size":130414,"count":17,"version":1},
+ {"id":"script","name":"Script","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-script.zip","size":1616806,"count":32,"version":1},
+ {"id":"signature","name":"Signature","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-signature.zip","size":1141755,"count":31,"version":1},
+ {"id":"sporty","name":"Sporty","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-sporty.zip","size":1399270,"count":78,"version":1},
+ {"id":"symbol","name":"Symbol","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-symbol.zip","size":2024153,"count":24,"version":1},
+ {"id":"tattoo","name":"Tattoo","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts/font-tattoo.zip","size":132782,"count":4,"version":1}
 ],
-"textstyles": {"zip": "https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/textstyles.zip", "size": 108504, "version": 1}
+"textstyles": {"zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/textstyles/textstyles.zip","size":108504,"version":1},
+"templates": {"zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@templates/templates/templates.zip","size":17261533,"version":1}
 }
