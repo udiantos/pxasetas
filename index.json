@@ -10,4 +10,6 @@
  {"id":"fancy","name":"Fancy","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-fancy.zip","size":2662466,"count":39,"version":1},
  {"id":"non-latin","name":"non-Latin","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-non-latin.zip","size":643202,"count":13,"version":1},
  {"id":"other","name":"Other","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/fonts-other.zip","size":643202,"count":1,"version":1}
-]}
+],
+"textstyles": {"zip": "https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/textstyles.zip", "size": 108504, "version": 1}
+}
