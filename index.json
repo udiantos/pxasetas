@@ -1,4 +1,5 @@
-{"categories":[
+{
+  "revision": 2,"categories":[
  {"id":"Stickers","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/stickers.zip","size":3691832,"version":1},
  {"id":"Emojis","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/emojis.zip","size":3742947,"version":1},
  {"id":"Logo","zip":"https://cdn.jsdelivr.net/gh/udiantos/pxasetas@main/stickers/logo.zip","size":562431,"version":1},
